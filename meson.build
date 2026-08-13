@@ -142,6 +142,7 @@ default_drivers = [
 endian_independent_drivers = virtual_drivers + [
     'aes3500',
     'synaptics',
+    'cros_fp',
 ]
 
 all_drivers = default_drivers + virtual_drivers
